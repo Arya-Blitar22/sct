@@ -16,6 +16,8 @@ versi LifeTime
 apt update -y && apt install -y bzip2 gzip wget init coreutils openssl git screen curl jq && wget -q https://raw.githubusercontent.com/Arya-Blitar22/sct/main/setup.sh && chmod +x setup.sh && ./setup.sh
 ````
 
+https://www.aryablitar.com
+
 ![logo](https://raw.githubusercontent.com/Arya-Blitar22/sct/main/scp.png)
 
 
